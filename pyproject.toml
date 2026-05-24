@@ -1,0 +1,7 @@
+[project]
+name = "python-module-13-2"
+version = "0.1.0"
+requires-python = ">=3.9"
+dependencies = [
+    "openpyxl>=3.1.5",
+]
